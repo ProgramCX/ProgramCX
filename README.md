@@ -69,29 +69,23 @@
 
 <details open>
   <summary>正在开发中</summary>
-  <a href="https://github.com/ProgramCX/FoxNAServer">
+
+  <a href="https://github.com/ProgramCX/GoQQBot">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=one_dark_pro" alt="material-me" />
-      <source media="(prefers-color-scheme: light)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=default" alt="material-me" />
-      <img src="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=default" alt="foxnaserver" />
-    </picture>
-  </a>
-  <a href="https://github.com/ProgramCX/FoxNAS">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAS&theme=one_dark_pro" alt="material-me" />
-      <source media="(prefers-color-scheme: light)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAS&theme=default" alt="material-me" />
-      <img src="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAS&theme=default" alt="foxnas" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=GoQQBot&theme=one_dark_pro" alt="material-me" />
+      <source media="(prefers-color-scheme: light)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=GoQQBot&theme=default" alt="material-me" />
+      <img src="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=GoQQBot&theme=default" alt="foxnas" />
     </picture>
   </a>
    <p>...</p>
 </details>
 <details>
 <summary>先暂停会，未来打算继续开发</summary>
- <a href="https://github.com/ProgramCX/flow_im_app">
+   <a href="https://github.com/ProgramCX/FoxNAServer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=flow_im_app&theme=one_dark_pro" alt="material-me" />
-      <source media="(prefers-color-scheme: light)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=flow_im_app&theme=default" alt="material-me" />
-      <img src="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=flow_im_app&theme=default" alt="flow_im_app" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=one_dark_pro" alt="material-me" />
+      <source media="(prefers-color-scheme: light)" srcset="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=default" alt="material-me" />
+      <img src="https://stats.programcx.cn/api/pin/?username=ProgramCX&repo=FoxNAServer&theme=default" alt="foxnaserver" />
     </picture>
   </a>
    <p>...</p>
