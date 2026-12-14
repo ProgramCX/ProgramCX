@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com/" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=71DB99&center=true&vCenter=true&random=true&width=450&lines=I+am+Cheng+Xu.;Full-stack+developer!;Welcome+to+my+github+profile!" alt="Typing SVG" />
+   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=71DB99&center=true&vCenter=true&random=false&width=500&lines=Hi%2C+I'm+Cheng+Xu!;Software+Engineering+Student;Exploring+AI+Agents;Keep+Learning%2C+Keep+Building." alt="Typing SVG" />
   </a>
 </div>
 
